@@ -18,9 +18,9 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'Last Comments Dashboard Module',
         'Display last comments on dashboard',
         'Franck Paul',
-        '12.0',
+        '12.1',
         [
-            'date'     => '2026-08-03T09:52:49+0200',
+            'date'     => '2026-11-07T16:45:29+0100',
             'requires' => [
                 ['core', '2.39'],
                 ['dmHelper', '5.0'],
