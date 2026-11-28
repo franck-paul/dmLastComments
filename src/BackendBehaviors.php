@@ -113,9 +113,6 @@ class BackendBehaviors
             $params['sql'] = ' AND comment_dt >= ' . self::composeSQLSince($recents) . ' ';
         }
 
-        // No need of user info here
-        $params['ignore_user'] = true;
-
         $rs = App::blog()->getComments($params, false);
         if (!$rs->isEmpty()) {
             $lines = function (MetaRecord $metaRecord, bool $large) use ($author, $date, $time, $last_id, &$last_counter) {
